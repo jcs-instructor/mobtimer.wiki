@@ -2,9 +2,9 @@
 
 ## Finish deploy
 
-### [ ] Copy changes from mobtimer-new repo, mobtimer-frontend
+### Copy changes from mobtimer-new repo, mobtimer-frontend
 
-### [ ] Deploy mobtimer-frontend to render.com (or vercel.com)
+### Deploy mobtimer-frontend to render.com (or vercel.com)
 
 - [ ] Set REACT_APP_WEBSOCKET_URL to something like: wss://final1-u56m.onrender.com
 - [ ] Verify working
@@ -12,7 +12,7 @@
 
 ## Participant UI (reorder, edit, delete, drag/drop)
 
-### [ ] Proposal: create route for replacing all existing participants, all work done in UI
+### Proposal: create route for replacing all existing participants, all work done in UI
 
 ### [ ] UI: Reorder participants with drag/drop
 
